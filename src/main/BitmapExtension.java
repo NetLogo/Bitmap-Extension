@@ -254,6 +254,8 @@ public class BitmapExtension extends DefaultClassManager {
 
       drawing.createGraphics().drawImage(image, xOffset, yOffset,
           null);
+
+      context.workspace().renderer().trailDrawer().sendPixels(true);
     }
   }
 
